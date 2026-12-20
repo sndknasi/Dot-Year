@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dot Year</string>
+    <string name="widget_name">Kalender Titik Setahun</string>
+    <string name="widget_description">Satu titik per hari: putih sudah lewat, kuning hari ini, abu belum lewat.</string>
+</resources>
